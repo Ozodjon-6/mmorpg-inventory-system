@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "compounds": [
+        {
+            "name": "Run ALL Services",
+            "configurations": [
+                "Catalog",
+                "Inventory",
+                "React Frontend"
+            ]
+        }
+    ],
+    "configurations": [
+        {
+            "name": "Catalog",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/Play.Catalog/src/Play.Catalog.Service/bin/Debug/net8.0/Play.Catalog.Service.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Play.Catalog/src/Play.Catalog.Service",
+            "stopAtEntry": false,
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Inventory",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/Play.Inventory/src/Play.Inventory.Srevice/bin/Debug/net8.0/Play.Inventory.Srevice.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Play.Inventory/src/Play.Inventory.Srevice",
+            "stopAtEntry": false,
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "React Frontend",
+            "type": "node",
+            "request": "launch",
+            "cwd": "${workspaceFolder}/frontend",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": [
+                "start"
+            ],
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen"
+        }
+    ]
+}
